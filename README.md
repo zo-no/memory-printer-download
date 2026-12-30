@@ -1,6 +1,6 @@
 # 回忆打印机
 
-**[下载安卓测试版 0.1.5（23.42 MB）](https://github.com/zo-no/memory-printer-download/releases/download/v0.1.5/MemoryPrinter-0.1.5.apk)**
+**[下载安卓测试版 0.1.5（23.42 MB）](https://raw.githubusercontent.com/zo-no/memory-printer-download/v0.1.5/MemoryPrinter-0.1.5.apk)**
 
 适用 Android 11 及以上。装过旧版请直接覆盖安装，卸载会清除本机回忆册。如果在微信里点不开，请用手机浏览器打开。
 
